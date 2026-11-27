@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1088096453027",
+    "firebase_url": "https://trip-relay-default-rtdb.firebaseio.com",
+    "project_id": "trip-relay",
+    "storage_bucket": "trip-relay.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088096453027:android:20211525e4da8201cd9a16",
+        "android_client_info": {
+          "package_name": "trip.relay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQB_wK0n1H8ujSgu1JzXvvWXPayHEA_CQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
